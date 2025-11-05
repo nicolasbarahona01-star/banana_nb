@@ -1,2 +1,2 @@
 # banana_nb
-dirst repo
+first repo
